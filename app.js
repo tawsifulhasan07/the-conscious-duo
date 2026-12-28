@@ -371,10 +371,14 @@
       <div class="container">
         <div class="section-label reveal">${esc(C.about.label)}</div>
         <div class="about-media-grid">
+          <div class="duo-card reveal">
+            <img src="${BASE}${esc(C.about.duoImage)}" alt="Tawsif and Tahamid together" />
+            <div class="duo-card-caption">${esc(C.about.duoCaption)}</div>
+          </div>
           ${C.about.portraits
             .map(
               (p, i) => `
-            <div class="portrait-slot reveal" style="transition-delay:${i * 90}ms">
+            <div class="portrait-slot reveal" style="transition-delay:${(i + 1) * 90}ms">
               <img src="${BASE}${esc(p.imageSrc)}" alt="${esc(p.imageAlt)}" />
               <div class="portrait-slot-top">
                 <span class="chip-upcoming">${esc(p.status)}</span>
@@ -387,10 +391,6 @@
           `
             )
             .join("")}
-          <div class="duo-card reveal" style="transition-delay:180ms">
-            <img src="${BASE}${esc(C.about.duoImage)}" alt="Tawsif and Tahamid together" />
-            <div class="duo-card-caption">${esc(C.about.duoCaption)}</div>
-          </div>
         </div>
         <p class="about-statement reveal">${esc(C.about.statement)}</p>
         <div class="process-wrap reveal">
