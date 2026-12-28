@@ -1,14 +1,8 @@
 /**
- * THE CONSCIOUS DUO — Editable Site Content
- * -----------------------------------------
- * Every word on the page lives in this file.
- * Edit text inside quotes without touching index.html, styles.css, or app.js.
- *
- * Rules kept here:
- * - English only.
- * - No exclamation marks. No emoji.
- * - Brand names stay exact in Latin script.
- * - Placeholders stay honest: UPCOMING until real.
+ * THE CONSCIOUS DUO — Editable Site Content (Multi-Page v2)
+ * ---------------------------------------------------------
+ * Every word, image path, and inner-page block lives in this file.
+ * Edit text inside quotes without touching HTML, CSS, or app.js.
  */
 
 window.SITE_CONTENT = {
@@ -18,16 +12,17 @@ window.SITE_CONTENT = {
       "A two-person studio in Dhaka, Bangladesh. Four upcoming YouTube channels and three companies being built on top of that attention.",
     wordmark: "THE CONSCIOUS DUO",
     statusLabel: "UPCOMING",
+    contactEmail: "consciousduo07@email.com",
   },
 
   nav: {
     links: [
-      { label: "Channels", href: "#channels" },
-      { label: "Companies", href: "#companies" },
-      { label: "Status", href: "#status" },
-      { label: "About", href: "#about" },
+      { label: "Channels", path: "channels/" },
+      { label: "Work", path: "work/" },
+      { label: "Status", path: "#status" },
+      { label: "About", path: "#about" },
     ],
-    cta: { label: "Start a project", href: "#footer" },
+    cta: { label: "Start a project", path: "#footer" },
   },
 
   hero: {
@@ -38,17 +33,14 @@ window.SITE_CONTENT = {
       { text: "Three companies.", accent: true },
     ],
     sub: "The Conscious Duo is a two-person studio. We decode hard things for an audience, then build the businesses that sell to it.",
-    primaryCta: { label: "See what's coming", href: "#channels" },
-    secondaryCta: { label: "Start a project", href: "#footer" },
+    primaryCta: { label: "See what's coming", path: "channels/" },
+    secondaryCta: { label: "Start a project", path: "#footer" },
+    duoImage: "assets/duo.jpg",
+    duoAlt: "Tawsif and Tahamid, The Conscious Duo",
     qrCard: {
       caption: "SCAN · GET 20% OFF",
       subnote: "PLACEHOLDER PATTERN · NOT A LIVE CODE",
       chip: "UPCOMING",
-      /**
-       * To swap the QR placeholder for a real QR image later:
-       * Set qrImageSrc to a path like "./assets/qr-chukti.png" (or a URL).
-       * Leave it as "" to keep the drawn placeholder pattern.
-       */
       qrImageSrc: "",
       qrImageAlt: "QR code",
     },
@@ -75,30 +67,119 @@ window.SITE_CONTENT = {
   channels: {
     label: "01 — THE AUDIENCE",
     intro: "Four channels. Four ways of decoding. Same rule: no noise.",
+    upcomingNote: "No episodes yet. First upload not fixed.",
     items: [
       {
+        slug: "decoding-islam",
+        path: "channels/decoding-islam/",
         index: "C-01",
         status: "UPCOMING",
         name: "DECODING ISLAM",
         line: "Sources, history, theology. No vibes.",
+        banner: "assets/channel-islam.jpg",
+        bannerAlt: "Decoding Islam banner",
+        pageIntro:
+          "A channel about what the sources actually say, where they come from, and how they have been read. Slow, sourced, unglamorous.",
+        whatFor:
+          "Most online discussion about Islam runs on short clips and unverified quotes. This channel exists to read primary sources carefully and put events back into historical context. Every claim gets checked against where it actually came from.",
+        pillars: [
+          { index: "01", text: "Sources and chains of narration" },
+          { index: "02", text: "Historical context" },
+          { index: "03", text: "Common claims, examined" },
+          { index: "04", text: "Practice, without noise" },
+        ],
+        wontBe: ["No reaction content.", "No listicles."],
+        facts: [
+          { label: "Format", value: "not set" },
+          { label: "Length", value: "not set" },
+          { label: "Cadence", value: "not set" },
+          { label: "Language", value: "not set" },
+          { label: "First upload", value: "not set" },
+        ],
       },
       {
+        slug: "decoding-universe",
+        path: "channels/decoding-universe/",
         index: "C-02",
         status: "UPCOMING",
         name: "DECODING UNIVERSE",
         line: "Cosmology and scale, taken seriously.",
+        banner: "assets/channel-universe.jpg",
+        bannerAlt: "Decoding Universe banner",
+        pageIntro:
+          "The scale of the thing we live inside, explained without shrinking it. Physics first, wonder second.",
+        whatFor:
+          "Space content often trades accuracy for loud music and vague adjectives. This channel looks at what telescopes, instruments, and equations actually show. Scale stays intact so the ideas mean something.",
+        pillars: [
+          { index: "01", text: "Scale, held honestly" },
+          { index: "02", text: "Cosmology" },
+          { index: "03", text: "The physics of the very small" },
+          { index: "04", text: "Missions and instruments" },
+        ],
+        wontBe: ["No reaction content.", "No listicles."],
+        facts: [
+          { label: "Format", value: "not set" },
+          { label: "Length", value: "not set" },
+          { label: "Cadence", value: "not set" },
+          { label: "Language", value: "not set" },
+          { label: "First upload", value: "not set" },
+        ],
       },
       {
+        slug: "decoding-psychology",
+        path: "channels/decoding-psychology/",
         index: "C-03",
         status: "UPCOMING",
         name: "DECODING PSYCHOLOGY",
         line: "Bias, behaviour, attention.",
+        banner: "assets/channel-psychology.jpg",
+        bannerAlt: "Decoding Psychology banner",
+        pageIntro:
+          "Why the mind takes shortcuts and who profits from them. Attention treated as a resource, not a mood.",
+        whatFor:
+          "Modern feeds and interfaces are built to exploit predictable human shortcuts. This channel breaks down cognitive bias, group pressure, and memory using plain evidence. The goal is seeing the mechanism clearly, not reciting pop-psychology slogans.",
+        pillars: [
+          { index: "01", text: "Bias" },
+          { index: "02", text: "Attention and feeds" },
+          { index: "03", text: "Behaviour in groups" },
+          { index: "04", text: "Memory" },
+        ],
+        wontBe: ["No reaction content.", "No listicles."],
+        facts: [
+          { label: "Format", value: "not set" },
+          { label: "Length", value: "not set" },
+          { label: "Cadence", value: "not set" },
+          { label: "Language", value: "not set" },
+          { label: "First upload", value: "not set" },
+        ],
       },
       {
+        slug: "decoding-health",
+        path: "channels/decoding-health/",
         index: "C-04",
         status: "UPCOMING",
         name: "DECODING HEALTH",
         line: "Sleep, food, training, longevity.",
+        banner: "assets/channel-health.jpg",
+        bannerAlt: "Decoding Health banner",
+        pageIntro:
+          "Sleep, food and training on the evidence that survives contact with real life. Longevity claims get checked, not repeated.",
+        whatFor:
+          "Health advice online shifts every week and rarely survives basic reading of the underlying studies. This channel focuses on fundamentals that actually compound: sleep, nutrition, and physical training. Bold longevity claims are tested against real evidence before they are ever repeated.",
+        pillars: [
+          { index: "01", text: "Sleep" },
+          { index: "02", text: "Food" },
+          { index: "03", text: "Training" },
+          { index: "04", text: "Longevity claims, checked" },
+        ],
+        wontBe: ["No reaction content.", "No listicles."],
+        facts: [
+          { label: "Format", value: "not set" },
+          { label: "Length", value: "not set" },
+          { label: "Cadence", value: "not set" },
+          { label: "Language", value: "not set" },
+          { label: "First upload", value: "not set" },
+        ],
       },
     ],
   },
@@ -107,9 +188,13 @@ window.SITE_CONTENT = {
     label: "02 — THE MACHINE",
     intro:
       "Three companies. Each one pays for the next experiment. None of them are live yet.",
+    upcomingNote: "In build. First shops not signed.",
     items: [
       {
+        slug: "chukti",
+        path: "work/chukti/",
         index: "01",
+        workIndex: "W-01",
         status: "UPCOMING",
         name: "CHUKTI",
         tagline: "The QR that brings them back.",
@@ -125,9 +210,32 @@ window.SITE_CONTENT = {
           "DAY 21 REMINDER",
           "RETURN",
         ],
+        whoFor:
+          "Independent cafes, restaurants, retail stores, and service counters in Dhaka that want first-time buyers to return without downloading an app.",
+        sequenceTitle: "HOW IT WORKS",
+        sequence: [
+          { index: "01", title: "Print & place", text: "A single counter card goes beside the cash register." },
+          { index: "02", title: "Scan & capture", text: "Customer leaves name, phone, address, and consent." },
+          { index: "03", title: "Offer window", text: "A real return offer stays active for 72 hours." },
+          { index: "04", title: "Day 21 reminder", text: "If they go quiet, WhatsApp sends the offer and a map pin." },
+        ],
+        pricing: [
+          { label: "Setup fee", value: "being set", note: "One-time onboarding, card layout, and branch page." },
+          { label: "Monthly per branch", value: "being set", note: "Hosting, record keeping, 72-hour logic, and day 21 reminders." },
+        ],
+        setupRows: [
+          { label: "Scan & consent flow", state: "in build", chip: "UPCOMING" },
+          { label: "72-hour offer logic", state: "in build", chip: "UPCOMING" },
+          { label: "Day 21 WhatsApp reminder", state: "configuring", chip: "UPCOMING" },
+          { label: "First pilot shops", state: "not signed", chip: "UPCOMING" },
+        ],
+        ctaLabel: "Ask about a pilot shop",
       },
       {
+        slug: "whop",
+        path: "work/whop/",
         index: "02",
+        workIndex: "W-02",
         status: "UPCOMING",
         name: "WHOP EDITS",
         tagline: "Short-form that doesn't look outsourced.",
@@ -136,9 +244,27 @@ window.SITE_CONTENT = {
         stamp: false,
         domain: "",
         flow: [],
+        whoFor:
+          "Whop sellers, info-product creators, and clipping campaigns that need sharp short-form edits that hold attention past the first three seconds.",
+        sequenceTitle: "THREE-STEP PROCESS",
+        sequence: [
+          { index: "01", title: "Brief & raw footage", text: "Send the campaign rules, target hook angle, and raw clips." },
+          { index: "02", title: "48-hour first draft", text: "Tight retention cut, clean captions, and deliberate pacing delivered in 48 hours." },
+          { index: "03", title: "Two revisions & ship", text: "Up to two clean revision rounds before final export under a monthly retainer." },
+        ],
+        pricing: [],
+        setupRows: [
+          { label: "Editing templates & style system", state: "in build", chip: "UPCOMING" },
+          { label: "Monthly retainer tiers", state: "being set", chip: "UPCOMING" },
+          { label: "Brief intake workflow", state: "open for discussion", chip: "UPCOMING" },
+        ],
+        ctaLabel: "Send a campaign brief",
       },
       {
+        slug: "brand",
+        path: "work/brand/",
         index: "03",
+        workIndex: "W-03",
         status: "UPCOMING",
         name: "BRAND & RETAIL",
         tagline: "A site people screenshot, a QR people scan.",
@@ -147,6 +273,21 @@ window.SITE_CONTENT = {
         stamp: false,
         domain: "",
         flow: [],
+        whoFor:
+          "Restaurants, cafes, and independent clothing labels that need cohesive identity, packaging, product photography, and a fast QR catalogue.",
+        sequenceTitle: "THREE-STEP PROCESS",
+        sequence: [
+          { index: "01", title: "Audit & direction", text: "Review the current identity, menu or catalogue, and customer touchpoints." },
+          { index: "02", title: "Design & shoot", text: "Build the visual system, packaging layouts, and product photography." },
+          { index: "03", title: "QR catalogue & handoff", text: "Ship a fast scan-to-buy web catalogue and hand over every asset cleanly." },
+        ],
+        pricing: [],
+        setupRows: [
+          { label: "Core design system", state: "in build", chip: "UPCOMING" },
+          { label: "QR catalogue starter", state: "in build", chip: "UPCOMING" },
+          { label: "Package pricing", state: "being set", chip: "UPCOMING" },
+        ],
+        ctaLabel: "Start a brand inquiry",
       },
     ],
   },
@@ -171,22 +312,24 @@ window.SITE_CONTENT = {
     label: "04 — ABOUT",
     portraits: [
       {
-        slotLabel: "PORTRAIT 01",
+        name: "Tawsif",
+        role: "CO-FOUNDER",
+        slotLabel: "TAWSIF · CO-FOUNDER",
         status: "UPCOMING",
-        /**
-         * To add a portrait photo later:
-         * Set imageSrc to "./assets/portrait-1.jpg" and leave empty to keep the slot.
-         */
-        imageSrc: "",
-        imageAlt: "Co-founder portrait 1",
+        imageSrc: "assets/tawsif.jpg",
+        imageAlt: "Tawsif, Co-Founder of The Conscious Duo",
       },
       {
-        slotLabel: "PORTRAIT 02",
+        name: "Tahamid",
+        role: "FOUNDER",
+        slotLabel: "TAHAMID · FOUNDER",
         status: "UPCOMING",
-        imageSrc: "",
-        imageAlt: "Co-founder portrait 2",
+        imageSrc: "assets/tahamid.jpg",
+        imageAlt: "Tahamid, Founder of The Conscious Duo",
       },
     ],
+    duoImage: "assets/duo.jpg",
+    duoCaption: "TAWSIF & TAHAMID — DHAKA, BD",
     statement:
       "Two brothers. One studio. We take two new clients a month and we don't do six-month roadmaps.",
     processLabel: "PROCESS",
